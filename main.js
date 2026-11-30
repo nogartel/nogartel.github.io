@@ -6,8 +6,6 @@
     const badge = document.createElement("img");
     badge.src = "assets/icons/Badge_GetItOnGP_ptpt_Digital_Fullcolor_GooglePlay.png";
     badge.alt = "Disponível no Google Play";
-    badge.style.height = "40px";
-    badge.style.width = "auto";
     use.closest("svg").replaceWith(badge);
   });
 
