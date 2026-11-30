@@ -331,14 +331,19 @@ a {
 
 .store-badge {
   display: inline-flex;
+  flex: 0 0 auto;
+  line-height: 0;
   transition: transform 0.25s var(--ease);
 }
 
 .store-badge svg,
 .store-badge img {
+  display: block;
   width: auto;
   height: 40px;
-  display: block;
+  max-width: none;
+  max-height: 40px;
+  object-fit: contain;
 }
 
 .store-badge:hover {
