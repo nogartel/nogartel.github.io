@@ -3,14 +3,141 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nogartel Apps</title>
-  <meta name="description" content="Apps Nogartel: FleetMap Manager, FleetMap Driver e Monitriip Driver — gestão de frotas e conformidade ANTT na palma da mão." />
+  <title>Nogartel Apps | FleetMap e Monitriip — gestão de frotas</title>
+  <meta name="description" content="Baixe os apps Nogartel: Gestor (FleetMap Manager), FleetMap Driver e Monitriip Driver. Gestão de frotas, motoristas e conformidade ANTT no celular." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Nogartel" />
   <meta name="theme-color" content="#3740b0" />
+  <link rel="canonical" href="https://nogartel.github.io/" />
   <link rel="icon" href="assets/brand/logo-icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/brand/logo-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Nogartel Apps" />
+  <meta property="og:url" content="https://nogartel.github.io/" />
+  <meta property="og:title" content="Nogartel Apps | FleetMap e Monitriip" />
+  <meta property="og:description" content="Baixe os apps Nogartel: Gestor, FleetMap Driver e Monitriip Driver — gestão de frotas e conformidade ANTT na palma da mão." />
+  <meta property="og:image" content="https://nogartel.github.io/assets/brand/hero-fleet.jpg" />
+  <meta property="og:image:width" content="2000" />
+  <meta property="og:image:height" content="906" />
+  <meta property="og:image:alt" content="Frota conectada Nogartel" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nogartel Apps | FleetMap e Monitriip" />
+  <meta name="twitter:description" content="Baixe os apps Nogartel: Gestor, FleetMap Driver e Monitriip Driver — gestão de frotas e conformidade ANTT na palma da mão." />
+  <meta name="twitter:image" content="https://nogartel.github.io/assets/brand/hero-fleet.jpg" />
+  <meta name="twitter:image:alt" content="Frota conectada Nogartel" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Asap:wght@500;600;700&family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://nogartel.com/#organization",
+        "name": "Nogartel",
+        "url": "https://nogartel.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://nogartel.github.io/assets/brand/logo-nogartel.png"
+        },
+        "sameAs": [
+          "https://nogartel.com"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nogartel.github.io/#website",
+        "name": "Nogartel Apps",
+        "url": "https://nogartel.github.io/",
+        "description": "Apps Nogartel para gestão de frotas, motoristas e Monitriip ANTT.",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "https://nogartel.com/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://nogartel.github.io/#webpage",
+        "url": "https://nogartel.github.io/",
+        "name": "Nogartel Apps | FleetMap e Monitriip — gestão de frotas",
+        "isPartOf": {
+          "@id": "https://nogartel.github.io/#website"
+        },
+        "about": {
+          "@id": "https://nogartel.com/#organization"
+        },
+        "description": "Baixe os apps Nogartel: Gestor (FleetMap Manager), FleetMap Driver e Monitriip Driver.",
+        "inLanguage": "pt-BR",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://nogartel.github.io/assets/brand/hero-fleet.jpg"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "Nogartel Gestor",
+        "alternateName": "FleetMap Manager",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "BusinessApplication",
+        "description": "Acesse dados em tempo real, alertas críticos, comandos aos veículos e consulta de rotas no celular.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "downloadUrl": [
+          "https://apps.apple.com/br/app/nogartel/id1594074409",
+          "https://play.google.com/store/apps/details?id=com.fleetmap.nogartel"
+        ],
+        "publisher": {
+          "@id": "https://nogartel.com/#organization"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "FleetMap Driver",
+        "operatingSystem": "Android",
+        "applicationCategory": "BusinessApplication",
+        "description": "App do motorista FleetMap: acompanhe atribuições e mantenha a cabine ligada à frota.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.fleetmap.driverapp",
+        "publisher": {
+          "@id": "https://nogartel.com/#organization"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "Monitriip Driver",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "BusinessApplication",
+        "description": "Identifique motoristas e envie eventos de viagem pelo Monitriip da ANTT.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "downloadUrl": [
+          "https://apps.apple.com/br/app/monitriip-driver/id6792935618",
+          "https://play.google.com/store/apps/details?id=com.monitriip.driver"
+        ],
+        "publisher": {
+          "@id": "https://nogartel.com/#organization"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#apps">Ir para os apps</a>
@@ -28,15 +155,15 @@
   </header>
 
   <main id="top">
-    <section class="hero" aria-labelledby="hero-brand">
+    <section class="hero" aria-labelledby="hero-heading">
       <div class="hero-media" aria-hidden="true">
         <img src="assets/brand/hero-fleet.jpg" alt="" width="2000" height="906" />
         <div class="hero-wash"></div>
       </div>
 
       <div class="hero-copy">
-        <img class="hero-logo" src="assets/brand/logo-nogartel-w.png" alt="" width="220" height="49" />
-        <h1>Apps para frotas conectadas, 24 horas por dia.</h1>
+        <img class="hero-logo" src="assets/brand/logo-nogartel-w.png" alt="Nogartel" width="220" height="49" />
+        <h1 id="hero-heading">Apps para frotas conectadas, 24 horas por dia.</h1>
         <p class="lede">
           Gerenciamos milhares de veículos conectados. Baixe FleetMap e Monitriip para gestão,
           controle e segurança da frota na palma da mão.
@@ -63,11 +190,9 @@
             acompanhar desempenho de veículos e motoristas.
           </p>
           <div class="store-row">
-            
-    <a href="https://apps.apple.com/br/app/nogartel/id1594074409?itscg=30200&itsct=apps_box_badge&mttnsubad=1594074409" style="display: inline-block;">
-    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/pt-br?releaseDate=1636416000" alt="Baixe na App Store" style="width: 134px; vertical-align: middle; object-fit: contain;" />
-    </a>
-    
+            <a class="store-badge" href="https://apps.apple.com/br/app/nogartel/id1594074409?itscg=30200&itsct=apps_box_badge&mttnsubad=1594074409" rel="noopener noreferrer" target="_blank" aria-label="Baixar Nogartel (FleetMap Manager) na App Store">
+              <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/pt-br?releaseDate=1636416000" alt="Baixe na App Store" width="134" height="40" />
+            </a>
             <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.fleetmap.nogartel" rel="noopener noreferrer" target="_blank" aria-label="Baixar Nogartel (FleetMap Manager) no Google Play">
               <svg viewBox="0 0 135 40" role="img" aria-hidden="true"><use href="#badge-google" /></svg>
             </a>

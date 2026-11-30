@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nogartel.github.io/sitemap.xml

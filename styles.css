@@ -334,7 +334,8 @@ a {
   transition: transform 0.25s var(--ease);
 }
 
-.store-badge svg {
+.store-badge svg,
+.store-badge img {
   width: auto;
   height: 40px;
   display: block;
