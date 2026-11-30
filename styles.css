@@ -346,6 +346,12 @@ a {
   object-fit: contain;
 }
 
+/* Google Play digital badge is edge-to-edge; Apple's has padding — match visual height */
+.store-badge img[src*="Badge_GetItOn"] {
+  height: 34px;
+  max-height: 34px;
+}
+
 .store-badge:hover {
   transform: translateY(-2px);
 }
