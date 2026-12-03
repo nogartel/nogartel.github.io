@@ -340,16 +340,16 @@ a {
 .store-badge img {
   display: block;
   width: auto;
-  height: 40px;
+  height: 48px;
   max-width: none;
-  max-height: 40px;
+  max-height: 48px;
   object-fit: contain;
 }
 
 /* Google Play digital badge is edge-to-edge; Apple's has padding — match visual height */
 .store-badge img[src*="Badge_GetItOn"] {
-  height: 34px;
-  max-height: 34px;
+  height: 41px;
+  max-height: 41px;
 }
 
 .store-badge:hover {
@@ -359,7 +359,7 @@ a {
 .store-soon {
   display: inline-flex;
   align-items: center;
-  min-height: 40px;
+  min-height: 48px;
   padding: 0 0.95rem;
   border: 1px dashed rgba(55, 64, 176, 0.35);
   border-radius: 4px;
