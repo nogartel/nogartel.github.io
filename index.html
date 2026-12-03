@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nogartel Apps | FleetMap e Monitriip — gestão de frotas</title>
-  <meta name="description" content="Baixe os apps Nogartel: Gestor (FleetMap Manager), FleetMap Driver e Monitriip Driver. Gestão de frotas, motoristas e conformidade ANTT no celular." />
+  <title>Nogartel Apps | FleetMap, Monitriip e Wuizy — gestão de frotas</title>
+  <meta name="description" content="Baixe os apps Nogartel: Gestor (FleetMap Manager), Motorista, Monitriip e Wuizy. Gestão de frotas, motoristas e conformidade ANTT no celular." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="author" content="Nogartel" />
   <meta name="theme-color" content="#3740b0" />
@@ -16,16 +16,16 @@
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="Nogartel Apps" />
   <meta property="og:url" content="https://nogartel.github.io/" />
-  <meta property="og:title" content="Nogartel Apps | FleetMap e Monitriip" />
-  <meta property="og:description" content="Baixe os apps Nogartel: Gestor, FleetMap Driver e Monitriip Driver — gestão de frotas e conformidade ANTT na palma da mão." />
+  <meta property="og:title" content="Nogartel Apps | FleetMap, Monitriip e Wuizy" />
+  <meta property="og:description" content="Baixe os apps Nogartel: Gestor, Motorista, Monitriip e Wuizy — gestão de frotas e conformidade ANTT na palma da mão." />
   <meta property="og:image" content="https://nogartel.github.io/assets/brand/hero-fleet.jpg" />
   <meta property="og:image:width" content="2000" />
   <meta property="og:image:height" content="906" />
   <meta property="og:image:alt" content="Frota conectada Nogartel" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Nogartel Apps | FleetMap e Monitriip" />
-  <meta name="twitter:description" content="Baixe os apps Nogartel: Gestor, FleetMap Driver e Monitriip Driver — gestão de frotas e conformidade ANTT na palma da mão." />
+  <meta name="twitter:title" content="Nogartel Apps | FleetMap, Monitriip e Wuizy" />
+  <meta name="twitter:description" content="Baixe os apps Nogartel: Gestor, Motorista, Monitriip e Wuizy — gestão de frotas e conformidade ANTT na palma da mão." />
   <meta name="twitter:image" content="https://nogartel.github.io/assets/brand/hero-fleet.jpg" />
   <meta name="twitter:image:alt" content="Frota conectada Nogartel" />
 
@@ -56,7 +56,7 @@
         "@id": "https://nogartel.github.io/#website",
         "name": "Nogartel Apps",
         "url": "https://nogartel.github.io/",
-        "description": "Apps Nogartel para gestão de frotas, motoristas e Monitriip ANTT.",
+        "description": "Apps Nogartel para gestão de frotas, motoristas, Monitriip ANTT e Wuizy.",
         "inLanguage": "pt-BR",
         "publisher": {
           "@id": "https://nogartel.com/#organization"
@@ -66,14 +66,14 @@
         "@type": "WebPage",
         "@id": "https://nogartel.github.io/#webpage",
         "url": "https://nogartel.github.io/",
-        "name": "Nogartel Apps | FleetMap e Monitriip — gestão de frotas",
+        "name": "Nogartel Apps | FleetMap, Monitriip e Wuizy — gestão de frotas",
         "isPartOf": {
           "@id": "https://nogartel.github.io/#website"
         },
         "about": {
           "@id": "https://nogartel.com/#organization"
         },
-        "description": "Baixe os apps Nogartel: Gestor (FleetMap Manager), FleetMap Driver e Monitriip Driver.",
+        "description": "Baixe os apps Nogartel: Gestor (FleetMap Manager), Motorista, Monitriip e Wuizy.",
         "inLanguage": "pt-BR",
         "primaryImageOfPage": {
           "@type": "ImageObject",
@@ -102,23 +102,28 @@
       },
       {
         "@type": "MobileApplication",
-        "name": "FleetMap Driver",
-        "operatingSystem": "Android",
+        "name": "Motorista",
+        "alternateName": "FleetMap Driver",
+        "operatingSystem": "iOS, Android",
         "applicationCategory": "BusinessApplication",
-        "description": "App do motorista FleetMap: acompanhe atribuições e mantenha a cabine ligada à frota.",
+        "description": "App do motorista: acompanhe atribuições e mantenha a cabine ligada à frota.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "BRL"
         },
-        "downloadUrl": "https://play.google.com/store/apps/details?id=com.fleetmap.driverapp",
+        "downloadUrl": [
+          "https://apps.apple.com/pt/app/fleetmap-driver/id1606533403",
+          "https://play.google.com/store/apps/details?id=com.fleetmap.driverapp"
+        ],
         "publisher": {
           "@id": "https://nogartel.com/#organization"
         }
       },
       {
         "@type": "MobileApplication",
-        "name": "Monitriip Driver",
+        "name": "Monitriip",
+        "alternateName": "Monitriip Driver",
         "operatingSystem": "iOS, Android",
         "applicationCategory": "BusinessApplication",
         "description": "Identifique motoristas e envie eventos de viagem pelo Monitriip da ANTT.",
@@ -131,6 +136,22 @@
           "https://apps.apple.com/br/app/monitriip-driver/id6792935618",
           "https://play.google.com/store/apps/details?id=com.monitriip.driver"
         ],
+        "publisher": {
+          "@id": "https://nogartel.com/#organization"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "Wuizy",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "BusinessApplication",
+        "description": "Localize em tempo real a sua frota Wuizy no celular — dados, mapa e acompanhamento para clientes Wuizy.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "downloadUrl": "https://apps.apple.com/pt/app/wuizy/id1623093958",
         "publisher": {
           "@id": "https://nogartel.com/#organization"
         }
@@ -150,7 +171,7 @@
       <a href="#fleetmap-manager">Gestor</a>
       <a href="#fleetmap-driver">Motorista</a>
       <a href="#monitriip-driver">Monitriip</a>
-      <a href="#monitriip-driver">Gestor 2.0</a>
+      <a href="#wuizy">Wuizy</a>
     </nav>
   </header>
 
@@ -165,7 +186,7 @@
         <img class="hero-logo" src="assets/brand/logo-nogartel-w.png" alt="Nogartel" width="220" height="49" />
         <h1 id="hero-heading">Apps para frotas conectadas, 24 horas por dia.</h1>
         <p class="lede">
-          Gerenciamos milhares de veículos conectados. Baixe FleetMap e Monitriip para gestão,
+          Gerenciamos milhares de veículos conectados. Baixe FleetMap, Monitriip e Wuizy para gestão,
           controle e segurança da frota na palma da mão.
         </p>
         <div class="cta-group">
@@ -190,10 +211,10 @@
             acompanhar desempenho de veículos e motoristas.
           </p>
           <div class="store-row">
-            <a class="store-badge" href="https://apps.apple.com/br/app/nogartel/id1594074409?itscg=30200&itsct=apps_box_badge&mttnsubad=1594074409" rel="noopener noreferrer" target="_blank" aria-label="Baixar Nogartel (FleetMap Manager) na App Store">
-              <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/pt-br?releaseDate=1636416000" alt="Baixe na App Store" width="134" height="40" />
+            <a class="store-badge" href="https://apps.apple.com/br/app/nogartel/id1594074409" rel="noopener noreferrer" target="_blank" aria-label="Baixar Gestor na App Store">
+              <svg viewBox="0 0 120 40" role="img" aria-hidden="true"><use href="#badge-apple" /></svg>
             </a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.fleetmap.nogartel" rel="noopener noreferrer" target="_blank" aria-label="Baixar Nogartel (FleetMap Manager) no Google Play">
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.fleetmap.nogartel" rel="noopener noreferrer" target="_blank" aria-label="Baixar Gestor no Google Play">
               <img src="assets/icons/Badge_GetItOnGP_ptpt_Digital_Fullcolor_GooglePlay.png" alt="Obter no Google Play" width="135" height="40" />
             </a>
           </div>
@@ -215,27 +236,29 @@
             <img class="app-icon" src="assets/icons/fleetmap-driver.png" alt="" width="72" height="72" />
             <div>
               <p class="eyebrow">Na estrada</p>
-              <h2>FleetMap Driver</h2>
+              <h2>Motorista</h2>
             </div>
           </div>
           <p>
-            O app do motorista FleetMap: entre com sua conta, acompanhe suas atribuições e
-            mantenha a cabine ligada à mesma frota que o Manager supervisiona.
+            O app do motorista: entre com sua conta, acompanhe suas atribuições e
+            mantenha a cabine ligada à mesma frota que o Gestor supervisiona.
           </p>
           <div class="store-row">
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.fleetmap.driverapp" rel="noopener noreferrer" target="_blank" aria-label="Baixar FleetMap Driver no Google Play">
+            <a class="store-badge" href="https://apps.apple.com/pt/app/fleetmap-driver/id1606533403" rel="noopener noreferrer" target="_blank" aria-label="Baixar Motorista na App Store">
+              <svg viewBox="0 0 120 40" role="img" aria-hidden="true"><use href="#badge-apple" /></svg>
+            </a>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.fleetmap.driverapp" rel="noopener noreferrer" target="_blank" aria-label="Baixar Motorista no Google Play">
               <img src="assets/icons/Badge_GetItOnGP_ptpt_Digital_Fullcolor_GooglePlay.png" alt="Obter no Google Play" width="135" height="40" />
             </a>
-            <span class="store-soon" title="Link da App Store em breve">App Store — em breve</span>
           </div>
         </div>
         <div class="app-stage">
           <div class="app-stage-bg" style="--shot: url('assets/brand/hero-fleet.jpg')" aria-hidden="true"></div>
           <figure class="device device-phone float-a">
-            <img src="assets/screens/fm-driver-1.png" alt="Tela de entrada do FleetMap Driver" width="296" height="592" loading="lazy" />
+            <img src="assets/screens/fm-driver-1.png" alt="Tela de entrada do app Motorista" width="296" height="592" loading="lazy" />
           </figure>
           <figure class="device device-phone float-b">
-            <img src="assets/screens/fm-driver-3.png" alt="Sessão autenticada do FleetMap Driver" width="370" height="592" loading="lazy" />
+            <img src="assets/screens/fm-driver-3.png" alt="Sessão autenticada do app Motorista" width="370" height="592" loading="lazy" />
           </figure>
         </div>
       </article>
@@ -246,7 +269,7 @@
             <img class="app-icon" src="assets/icons/monitriip-driver.png" alt="" width="72" height="72" />
             <div>
               <p class="eyebrow">Homologado ANTT</p>
-              <h2>Monitriip Driver</h2>
+              <h2>Monitriip</h2>
             </div>
           </div>
           <p>
@@ -254,10 +277,10 @@
             da preparação da viagem à sincronização GPS enquanto a operação está em andamento.
           </p>
           <div class="store-row">
-            <a class="store-badge" href="https://apps.apple.com/br/app/monitriip-driver/id6792935618" rel="noopener noreferrer" target="_blank" aria-label="Baixar Monitriip Driver na App Store">
+            <a class="store-badge" href="https://apps.apple.com/br/app/monitriip-driver/id6792935618" rel="noopener noreferrer" target="_blank" aria-label="Baixar Monitriip na App Store">
               <svg viewBox="0 0 120 40" role="img" aria-hidden="true"><use href="#badge-apple" /></svg>
             </a>
-            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.monitriip.driver" rel="noopener noreferrer" target="_blank" aria-label="Baixar Monitriip Driver no Google Play">
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.monitriip.driver" rel="noopener noreferrer" target="_blank" aria-label="Baixar Monitriip no Google Play">
               <img src="assets/icons/Badge_GetItOnGP_ptpt_Digital_Fullcolor_GooglePlay.png" alt="Obter no Google Play" width="135" height="40" />
             </a>
           </div>
@@ -265,10 +288,41 @@
         <div class="app-stage">
           <div class="app-stage-bg" style="--shot: url('assets/brand/bg-monitriip.jpg')" aria-hidden="true"></div>
           <figure class="device device-phone float-a">
-            <img src="assets/screens/monit-phone.png" alt="Monitriip Driver — seleção de veículos" width="390" height="844" loading="lazy" />
+            <img src="assets/screens/monit-phone.png" alt="Monitriip — seleção de veículos" width="390" height="844" loading="lazy" />
           </figure>
           <figure class="device device-phone float-b">
             <img src="assets/screens/monit-1.png" alt="Console do motorista Monitriip" width="333" height="592" loading="lazy" />
+          </figure>
+        </div>
+      </article>
+
+      <article class="app-panel reverse" id="wuizy">
+        <div class="app-copy">
+          <div class="app-identity">
+            <img class="app-icon" src="assets/icons/wuizy.png" alt="" width="72" height="72" />
+            <div>
+              <p class="eyebrow">Clientes Wuizy</p>
+              <h2>Wuizy</h2>
+            </div>
+          </div>
+          <p>
+            Localize em tempo real a sua frota Wuizy: mapa, veículos e acompanhamento
+            no celular — para clientes Wuizy que precisam ver a operação a qualquer hora.
+          </p>
+          <div class="store-row">
+            <a class="store-badge" href="https://apps.apple.com/pt/app/wuizy/id1623093958" rel="noopener noreferrer" target="_blank" aria-label="Baixar Wuizy na App Store">
+              <svg viewBox="0 0 120 40" role="img" aria-hidden="true"><use href="#badge-apple" /></svg>
+            </a>
+            <span class="store-soon" title="Link do Google Play em breve">Google Play — em breve</span>
+          </div>
+        </div>
+        <div class="app-stage">
+          <div class="app-stage-bg" style="--shot: url('assets/brand/bg-gestao.jpg')" aria-hidden="true"></div>
+          <figure class="device device-phone float-a">
+            <img src="assets/screens/wuizy-1.png" alt="Login do app Wuizy" width="392" height="696" loading="lazy" />
+          </figure>
+          <figure class="device device-phone float-b">
+            <img src="assets/screens/wuizy-2.png" alt="Mapa do Wuizy em tempo real" width="392" height="696" loading="lazy" />
           </figure>
         </div>
       </article>
@@ -278,7 +332,7 @@
   <footer class="site-footer">
     <div class="footer-brand">
       <img src="assets/brand/logo-nogartel-w.png" alt="Nogartel" width="140" height="31" />
-      <p>Apps para gestão de frotas, motoristas e Monitriip.</p>
+      <p>Apps para gestão de frotas, motoristas, Monitriip e Wuizy.</p>
     </div>
     <div class="footer-meta">
       <a href="https://nogartel.com" rel="noopener noreferrer" target="_blank">nogartel.com</a>
