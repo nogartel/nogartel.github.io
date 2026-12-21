@@ -440,6 +440,10 @@ a {
 }
 
 .footer-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.35rem;
   text-align: right;
   font-family: var(--font-info);
 }
@@ -451,6 +455,10 @@ a {
 
 .footer-meta a:hover {
   color: #c9d2ff;
+}
+
+.footer-meta p {
+  margin-top: 0.3rem;
 }
 
 @keyframes rise {
